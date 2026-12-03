@@ -1,3 +1,4 @@
+# Pipeline CI/CD: despliegue automático del backend Laravel hacia Hostinger vía SSH + rsync
 name: 🚀 Deploy Backend Laravel → Hostinger
 
 on:
